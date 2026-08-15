@@ -109,5 +109,25 @@ This project only evaluates password characteristics based on predefined rules. 
 
 ## Conclusion
 
-The Password Strength Checker successfully evaluates passwords using length, character-case, number, and special-character requirements. The project demonstrates Python programming concepts such as functions, conditional statements, loops, string processing, Boolean values, and user input validation.
+The Password Strength Checker successfully evaluates passwords using length, character-case, number, and special-character requirements. The project demonstrates Python programming concepts such as functions, conditional statements, loops, string 
+
+## Screenshots
+
+### Strong Password
+
+<img width="296" height="386" alt="strong_password" src="https://github.com/user-attachments/assets/66c1dfc1-b622-43fe-8ed1-f1aee1346d32" />
+
+
+### Medium Password
+
+![Medium Password](screenshots/medium_password.png)
+
+### Weak Password
+
+![Weak Password](screenshots/weak_password.png)
+
+### Empty Password Validation
+
+![Empty Password](screenshots/empty_password.png)
+processing, Boolean values, and user input validation.
 
