@@ -120,14 +120,17 @@ The Password Strength Checker successfully evaluates passwords using length, cha
 
 ### Medium Password
 
-![Medium Password](screenshots/medium_password.png)
+<img width="293" height="395" alt="medium_password" src="https://github.com/user-attachments/assets/c05722a6-709f-4700-a489-5b28f11036d6" />
+
 
 ### Weak Password
+<img width="298" height="379" alt="weak_password" src="https://github.com/user-attachments/assets/6fd7c3bf-5e12-4fa1-be2d-bb57b3c8501e" />
 
-![Weak Password](screenshots/weak_password.png)
+
 
 ### Empty Password Validation
+<img width="357" height="219" alt="empty_password" src="https://github.com/user-attachments/assets/7796ee92-b8d8-4425-9bbe-eafb09b7c679" />
 
-![Empty Password](screenshots/empty_password.png)
+
 processing, Boolean values, and user input validation.
 
